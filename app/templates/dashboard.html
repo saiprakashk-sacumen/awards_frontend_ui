@@ -1,0 +1,11 @@
+
+{% extends "base.html" %}
+{% block content %}
+  <h1>Welcome, {{ user.name }} 👋</h1>
+  <div class="card">
+    <p><strong>Email:</strong> {{ user.emailid }}</p>
+    <p><strong>Role:</strong> {{ user.role }}</p>
+    <p><strong>Created At:</strong> {{ user.createdat }}</p>
+    <p><strong>Last Modified:</strong> {{ user.modifiedat }}</p>
+  </div>
+{% endblock %}

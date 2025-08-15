@@ -1,0 +1,17 @@
+
+{% extends "base.html" %}
+{% block content %}
+  <h1>Login</h1>
+  {% if error %}<div class="alert">{{ error }}</div>{% endif %}
+  {% if registered %}<div class="success">Registration successful. Please log in.</div>{% endif %}
+  <form method="post" class="card">
+    <label>Email
+      <input type="email" name="emailid" placeholder="you@example.com" required value="{{ emailid or '' }}">
+    </label>
+    <label>Password
+      <input type="password" name="password" placeholder="••••••••" required>
+    </label>
+    <button type="submit">Sign in</button>
+    <p>No account? <a href="/register">Create one</a></p>
+  </form>
+{% endblock %}

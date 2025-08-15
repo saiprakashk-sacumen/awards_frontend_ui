@@ -1,0 +1,22 @@
+
+{% extends "base.html" %}
+{% block content %}
+  <h1>Create account</h1>
+  {% if error %}<div class="alert">{{ error }}</div>{% endif %}
+  <form method="post" class="card">
+    <label>Name
+      <input type="text" name="name" placeholder="Your name" required value="{{ name or '' }}">
+    </label>
+    <label>Email
+      <input type="email" name="emailid" placeholder="you@example.com" required value="{{ emailid or '' }}">
+    </label>
+    <label>Password
+      <input type="password" name="password" placeholder="Min 6 characters" required>
+    </label>
+    <label>Role
+      <input type="text" name="role" placeholder="user" value="{{ role or 'user' }}">
+    </label>
+    <button type="submit">Register</button>
+    <p>Already have an account? <a href="/login">Sign in</a></p>
+  </form>
+{% endblock %}
